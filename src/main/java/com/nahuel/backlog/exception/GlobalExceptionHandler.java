@@ -1,4 +1,4 @@
-package backlog.nahuel.backlog.exception;
+package com.nahuel.backlog.exception;
 
 import jakarta.validation.ConstraintViolationException;
 import jakarta.ws.rs.core.Response;
@@ -37,7 +37,7 @@ public class GlobalExceptionHandler {
                 .map(v -> v.getPropertyPath() + ": " + v.getMessage())
                 .toList();
         ErrorResponse error = new ErrorResponse(
-                "Error de validación",
+                "Error de validaciÃ³n",
                 400,
                 LocalDateTime.now(),
                 errors

@@ -1,8 +1,8 @@
-package backlog.nahuel.backlog.mapper;
+package com.nahuel.backlog.mapper;
 
-import backlog.nahuel.backlog.dto.GameResponse;
-import backlog.nahuel.backlog.dto.GameRequest;
-import backlog.nahuel.backlog.entity.Game;
+import com.nahuel.backlog.dto.GameResponse;
+import com.nahuel.backlog.dto.GameRequest;
+import com.nahuel.backlog.entity.Game;
 import jakarta.enterprise.context.ApplicationScoped;
 
 @ApplicationScoped

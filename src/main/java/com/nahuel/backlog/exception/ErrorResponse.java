@@ -1,4 +1,4 @@
-package backlog.nahuel.backlog.exception;
+package com.nahuel.backlog.exception;
 
 import java.time.LocalDateTime;
 import java.util.List;

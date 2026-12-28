@@ -1,4 +1,4 @@
-package backlog.nahuel.backlog.entity;
+package com.nahuel.backlog.entity;
 
 public enum Platform {
     PC,

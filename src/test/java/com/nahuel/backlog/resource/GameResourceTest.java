@@ -1,9 +1,9 @@
-package backlog.nahuel.backlog.resource;
+package com.nahuel.backlog.resource;
 
-import backlog.nahuel.backlog.dto.GameRequest;
-import backlog.nahuel.backlog.entity.GameStatus;
-import backlog.nahuel.backlog.entity.Platform;
-import backlog.nahuel.backlog.repository.GameRepository;
+import com.nahuel.backlog.dto.GameRequest;
+import com.nahuel.backlog.entity.GameStatus;
+import com.nahuel.backlog.entity.Platform;
+import com.nahuel.backlog.repository.GameRepository;
 import io.quarkus.test.junit.QuarkusTest;
 import io.restassured.http.ContentType;
 import jakarta.inject.Inject;
@@ -113,7 +113,7 @@ class GameResourceTest {
                 Platform.PC,
                 GameStatus.TERMINADO,
                 new BigDecimal("9.2"),
-                "Clásico absoluto",
+                "ClÃ¡sico absoluto",
                 LocalDate.of(2025, 11, 1),
                 LocalDate.of(2025, 12, 30)
         ));
@@ -147,7 +147,7 @@ class GameResourceTest {
                 Platform.PC,
                 GameStatus.TERMINADO,
                 new BigDecimal("9.5"),
-                "Increíble jugabilidad",
+                "IncreÃ­ble jugabilidad",
                 LocalDate.of(2026, 1, 10),
                 LocalDate.of(2026, 2, 1)
         );
@@ -162,7 +162,7 @@ class GameResourceTest {
                 .body("gameId", equalTo(id.intValue()))
                 .body("status", equalTo("TERMINADO"))
                 .body("rating", equalTo(9.5f))
-                .body("notes", equalTo("Increíble jugabilidad"))
+                .body("notes", equalTo("IncreÃ­ble jugabilidad"))
                 .body("endDate", equalTo("2026-02-01"));
     }
 

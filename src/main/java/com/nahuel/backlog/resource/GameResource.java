@@ -1,9 +1,9 @@
-package backlog.nahuel.backlog.resource;
+package com.nahuel.backlog.resource;
 
-import backlog.nahuel.backlog.dto.GameRequest;
-import backlog.nahuel.backlog.dto.GameResponse;
-import backlog.nahuel.backlog.entity.GameStatus;
-import backlog.nahuel.backlog.service.GameService;
+import com.nahuel.backlog.dto.GameRequest;
+import com.nahuel.backlog.dto.GameResponse;
+import com.nahuel.backlog.entity.GameStatus;
+import com.nahuel.backlog.service.GameService;
 import jakarta.enterprise.context.ApplicationScoped;
 import jakarta.validation.Valid;
 import jakarta.ws.rs.*;
@@ -23,7 +23,7 @@ import java.net.URI;
 @Path("/api/games")
 @Produces(MediaType.APPLICATION_JSON)
 @Consumes(MediaType.APPLICATION_JSON)
-@Tag(name = "Games", description = "Gestión del backlog personal de videojuegos")
+@Tag(name = "Games", description = "GestiÃ³n del backlog personal de videojuegos")
 public class GameResource {
     private final GameService gameService;
 
@@ -43,7 +43,7 @@ public class GameResource {
     @GET
     @Operation(summary = "Buscar un videojuego por el estado o su titulo o en su defecto todos los videojuegos registrados")
     @APIResponse(responseCode = "200", description = "Videojuego(s) encontrado(s)")
-    @APIResponse(responseCode = "400", description = "Parámetro de filtro inválido")
+    @APIResponse(responseCode = "400", description = "ParÃ¡metro de filtro invÃ¡lido")
     public Response findByFilters(@QueryParam("status") GameStatus status, @QueryParam("title") String title) {
         return Response.ok(gameService.findGames(status, title)).build();
     }
@@ -51,7 +51,7 @@ public class GameResource {
     @POST
     @Operation(summary = "Crear un nuevo videojuego")
     @APIResponse(responseCode = "201", description = "Videojuego creado")
-    @APIResponse(responseCode = "400", description = "Datos inválidos en la solicitud")
+    @APIResponse(responseCode = "400", description = "Datos invÃ¡lidos en la solicitud")
     public Response create(@Valid GameRequest req, @Context UriInfo uriInfo) {
         GameResponse created = gameService.create(req);
         URI location = uriInfo.getAbsolutePathBuilder()
@@ -64,7 +64,7 @@ public class GameResource {
     @Path("/{id}")
     @Operation(summary = "Actualizar un videojuego")
     @APIResponse(responseCode = "200", description = "Videojuego actualizado")
-    @APIResponse(responseCode = "400", description = "Datos inválidos en la solicitud")
+    @APIResponse(responseCode = "400", description = "Datos invÃ¡lidos en la solicitud")
     @APIResponse(responseCode = "404", description = "Videojuego no encontrado")
     public Response update(@PathParam("id") Long id,  @Valid GameRequest req) {
         return Response.ok(gameService.update(req, id)).build();
