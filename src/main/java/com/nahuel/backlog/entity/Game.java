@@ -28,7 +28,7 @@ public class Game {
     @Column(precision = 3, scale = 1)
     private BigDecimal rating;
 
-    @Column(nullable = true)
+    @Column(nullable = true, length = 1000)
     private String notes;
 
     @Column(name = "start_date", nullable = true)
