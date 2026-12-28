@@ -5,6 +5,7 @@ import com.nahuel.backlog.dto.GameResponse;
 import com.nahuel.backlog.entity.GameStatus;
 import com.nahuel.backlog.service.GameService;
 import jakarta.enterprise.context.ApplicationScoped;
+import jakarta.validation.Valid;
 import jakarta.ws.rs.*;
 import jakarta.ws.rs.core.Context;
 import jakarta.ws.rs.core.MediaType;
@@ -37,7 +38,7 @@ public class GameResource {
     }
 
     @POST
-    public Response create(GameRequest req, @Context UriInfo uriInfo) {
+    public Response create(@Valid GameRequest req, @Context UriInfo uriInfo) {
         GameResponse created = gameService.create(req);
         URI location = uriInfo.getAbsolutePathBuilder()
                 .path(created.gameId().toString())
@@ -47,7 +48,7 @@ public class GameResource {
 
     @PUT
     @Path("/{id}")
-    public Response update(@PathParam("id") Long id, GameRequest req) {
+    public Response update(@PathParam("id") Long id,  @Valid GameRequest req) {
         return Response.ok(gameService.update(req, id)).build();
     }
 
