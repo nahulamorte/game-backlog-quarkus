@@ -1,4 +1,4 @@
-package com.nahuel.backlog.exception;
+package backlog.nahuel.backlog.exception;
 
 import jakarta.validation.ConstraintViolationException;
 import jakarta.ws.rs.core.Response;

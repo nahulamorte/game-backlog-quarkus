@@ -1,9 +1,9 @@
-package com.nahuel.backlog.resource;
+package backlog.nahuel.backlog.resource;
 
-import com.nahuel.backlog.dto.GameRequest;
-import com.nahuel.backlog.dto.GameResponse;
-import com.nahuel.backlog.entity.GameStatus;
-import com.nahuel.backlog.service.GameService;
+import backlog.nahuel.backlog.dto.GameRequest;
+import backlog.nahuel.backlog.dto.GameResponse;
+import backlog.nahuel.backlog.entity.GameStatus;
+import backlog.nahuel.backlog.service.GameService;
 import jakarta.enterprise.context.ApplicationScoped;
 import jakarta.validation.Valid;
 import jakarta.ws.rs.*;

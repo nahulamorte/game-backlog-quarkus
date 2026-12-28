@@ -1,13 +1,13 @@
-package com.nahuel.backlog.service;
+package backlog.nahuel.backlog.service;
 
-import com.nahuel.backlog.dto.GameRequest;
-import com.nahuel.backlog.dto.GameResponse;
-import com.nahuel.backlog.entity.Game;
-import com.nahuel.backlog.entity.GameStatus;
-import com.nahuel.backlog.exception.GameNotFoundException;
-import com.nahuel.backlog.exception.InvalidGameDataException;
-import com.nahuel.backlog.mapper.GameMapper;
-import com.nahuel.backlog.repository.GameRepository;
+import backlog.nahuel.backlog.dto.GameResponse;
+import backlog.nahuel.backlog.entity.GameStatus;
+import backlog.nahuel.backlog.exception.InvalidGameDataException;
+import backlog.nahuel.backlog.repository.GameRepository;
+import backlog.nahuel.backlog.dto.GameRequest;
+import backlog.nahuel.backlog.entity.Game;
+import backlog.nahuel.backlog.exception.GameNotFoundException;
+import backlog.nahuel.backlog.mapper.GameMapper;
 import jakarta.enterprise.context.ApplicationScoped;
 import jakarta.transaction.Transactional;
 

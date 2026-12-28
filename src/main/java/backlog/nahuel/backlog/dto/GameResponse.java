@@ -1,7 +1,7 @@
-package com.nahuel.backlog.dto;
+package backlog.nahuel.backlog.dto;
 
-import com.nahuel.backlog.entity.GameStatus;
-import com.nahuel.backlog.entity.Platform;
+import backlog.nahuel.backlog.entity.GameStatus;
+import backlog.nahuel.backlog.entity.Platform;
 
 import java.math.BigDecimal;
 import java.time.LocalDate;

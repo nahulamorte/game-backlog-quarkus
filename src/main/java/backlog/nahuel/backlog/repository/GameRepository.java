@@ -1,7 +1,7 @@
-package com.nahuel.backlog.repository;
+package backlog.nahuel.backlog.repository;
 
-import com.nahuel.backlog.entity.Game;
-import com.nahuel.backlog.entity.GameStatus;
+import backlog.nahuel.backlog.entity.Game;
+import backlog.nahuel.backlog.entity.GameStatus;
 import io.quarkus.hibernate.orm.panache.PanacheRepository;
 import io.quarkus.panache.common.Parameters;
 import jakarta.enterprise.context.ApplicationScoped;
